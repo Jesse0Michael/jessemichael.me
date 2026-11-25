@@ -9,6 +9,9 @@ functions/.runtimeconfig.json
 # production
 /build
 
+# Original project recordings
+/video-originals/
+
 # misc
 .DS_Store
 .env.local

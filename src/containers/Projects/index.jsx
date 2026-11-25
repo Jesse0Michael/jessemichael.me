@@ -6,6 +6,66 @@ class Projects extends Component {
     return (
       <div className="projects">
         <Project
+          title="Kings Road"
+          date="2026"
+          description="I used React and Three.js to bring a tavern dice game from the world of Khyriel to the browser. Pick a role at the carved wooden table and play against two computer opponents.
+          <br /><br />
+          As the Builder, you put up walls and score a point for each soldier lost breaking through them. As the Army, you score for each soldier you get to the castle. As the Runner, you earn a point for each new location you reach on your turn. The first to 15 points wins."
+          video="/projects/kingsroad/KingsRoad.mp4"
+          buttons={[
+            {
+              text: "Code",
+              link: "https://github.com/Jesse0Michael/kings-road",
+              icon: "code"
+            },
+            {
+              text: "Play",
+              link: "https://jesse0michael.github.io/kings-road/",
+              icon: "play_arrow"
+            }
+          ]}
+        />
+        <Project
+          title="Prayer Deck"
+          date="2026"
+          description="Prayer Deck started with a stack of paper cards I made by hand. Each one had a name and a little drawing of a person, a couple, or a family. I'd shuffle the deck, draw three cards, and turn them over one at a time to pray for the people on them.
+          <br /><br />
+          Making each new card took long enough that I eventually stopped adding people. I built the app to keep that same ritual. Now I can add someone by name as soon as they come to mind, then fill in their portrait and notes later."
+          video="/projects/prayerdeck/PrayerDeck.mp4"
+          buttons={[
+            {
+              text: "Code",
+              link: "https://github.com/Jesse0Michael/prayer-deck",
+              icon: "code"
+            },
+            {
+              text: "Open App",
+              link: "https://prayer-deck.pages.dev/",
+              icon: "launch"
+            }
+          ]}
+        />
+        <Project
+          title="UUID Farm"
+          date="2020"
+          description="UUID Farm started as a programming joke. Where does a universally unique identifier go when you're done with it? At the farm you can surrender a UUID you no longer need or adopt one that someone else has dropped off.
+          <br /><br />
+          I built the adoption desk with Go and Firestore, so it really does keep each identifier until someone gives it a new home. Writing the API spec led me to contribute fixes to OpenAPI Generator during Hacktoberfest."
+          video="/projects/uuidfarm/UUIDFarm.mp4"
+          buttons={[
+            {
+              text: "Code",
+              link: "https://github.com/Jesse0Michael/uuid-farm",
+              icon: "code"
+            },
+            {
+              text: "Visit Farm",
+              link: "https://uuid-farm-q5tygmp7oq-uc.a.run.app/",
+              icon: "launch"
+            }
+          ]}
+        />
+        <Project
           title="Wubs"
           date="2019"
           description="Just like a dream, Wubs comes to life. Fly with Wubs, the elephant, to all the places he's been. 
@@ -19,6 +79,11 @@ class Projects extends Component {
               link: "https://github.com/RaineyStreetGames/Wubs",
               icon: "code"
             },
+            {
+              text: "Play",
+              link: "https://raineystreetgames.itch.io/wubs",
+              icon: "play_arrow"
+            }
           ]}
         />
         <Project
@@ -78,6 +143,11 @@ class Projects extends Component {
               text: "Code",
               link: "https://github.com/RaineyStreetGames/Transport",
               icon: "code"
+            },
+            {
+              text: "Play",
+              link: "https://raineystreetgames.itch.io/transportation-day",
+              icon: "play_arrow"
             }
           ]}
         />
@@ -95,6 +165,11 @@ class Projects extends Component {
               text: "Code",
               link: "https://github.com/RaineyStreetGames/PhoneBuddy-Unity",
               icon: "code"
+            },
+            {
+              text: "Play",
+              link: "https://raineystreetgames.itch.io/boxster",
+              icon: "play_arrow"
             }
           ]}
         />
@@ -120,7 +195,7 @@ class Projects extends Component {
           buttons={[
             {
               text: "Play",
-              link: "/projects/ld29/ld29play.html",
+              link: "https://raineystreetgames.itch.io/beneath-the-surface",
               icon: "play_arrow"
             },
             {
